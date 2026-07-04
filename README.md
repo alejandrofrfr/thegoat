@@ -7,6 +7,9 @@
 
 ## Project Log
 ### Day 1 — [5/7/2026]
-Started learning Python basics via CS50P. 
-Set up this GitHub profile.
-Built a simple calculator script. 
+**Setup + Python Foundations**
+
+Install Python, VS Code, and Git. Create a GitHub account.
+CS50P Lecture 0 (functions, variables, conditionals).
+Practice: write 5 small scripts (temperature converter, simple calculator, etc.)
+End of day: make your first GitHub commit — even just a "hello world" repo.
